@@ -1,0 +1,32 @@
+[03-Jun-2025 13:21:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 13:21:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 15:23:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 15:23:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 17:58:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 17:58:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 19:36:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9
+[03-Jun-2025 19:37:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/seeders/DatabaseSeeder.php on line 9

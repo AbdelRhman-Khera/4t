@@ -1,0 +1,840 @@
+[03-Jun-2025 13:20:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 13:20:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 13:20:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 13:20:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 13:20:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 13:20:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 13:20:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 13:20:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 13:20:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 13:20:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 13:20:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 13:20:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 13:20:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 13:20:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 13:20:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 13:20:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 13:20:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 13:20:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 13:20:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 13:20:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 13:20:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 13:20:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 13:20:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 13:20:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 13:20:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 13:20:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 15:22:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 15:22:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 15:22:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 15:22:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 15:22:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 15:23:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 15:23:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 15:23:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 15:23:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 15:23:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 15:23:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 15:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 15:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 15:23:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 15:23:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 15:23:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 15:23:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 15:23:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 15:23:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 15:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 15:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 15:23:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 15:23:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 15:23:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 15:23:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 15:23:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 16:15:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 16:15:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 16:15:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 16:16:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 16:16:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 16:16:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 16:16:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 16:16:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 16:18:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 16:19:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 16:19:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 16:19:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 17:58:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 17:58:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 17:58:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 17:58:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 17:58:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 17:58:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 17:58:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 17:58:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 17:58:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 17:58:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 17:58:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 17:58:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 17:58:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 17:58:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 17:58:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 17:58:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 17:58:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 17:58:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 17:58:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 17:58:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 17:58:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 17:58:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 17:58:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 17:58:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 17:58:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 17:58:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 19:35:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 19:35:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 19:35:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 19:35:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 19:36:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 19:36:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 19:36:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 19:36:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 19:36:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 19:36:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 19:36:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 19:36:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/PreviousProject.php on line 8
+[03-Jun-2025 19:36:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 19:36:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 19:36:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 19:36:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 19:36:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 19:36:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBag.php on line 8
+[03-Jun-2025 19:36:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 19:36:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 19:36:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 19:36:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 19:36:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 19:36:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 19:36:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 19:36:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 20:55:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Course.php on line 8
+[03-Jun-2025 20:56:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/Hall.php on line 8
+[03-Jun-2025 20:56:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 20:57:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherService.php on line 8
+[03-Jun-2025 20:57:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/OtherServiceProvider.php on line 8
+[03-Jun-2025 20:59:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 20:59:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainersProfile.php on line 8
+[03-Jun-2025 21:02:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingBagsTrainerProfile.php on line 8
+[03-Jun-2025 21:02:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 21:02:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersService.php on line 8
+[03-Jun-2025 21:02:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/User.php on line 11
+[03-Jun-2025 23:06:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:07:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:07:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:07:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:07:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:07:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:07:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:09:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:10:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:18:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:18:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:19:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:20:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:20:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:22:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:23:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:23:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:23:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:25:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:25:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:25:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:28:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:29:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:29:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:29:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:29:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:30:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:30:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:30:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:30:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:30:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:31:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:31:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:32:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[03-Jun-2025 23:32:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:32:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:32:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:32:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:33:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:33:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:34:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[03-Jun-2025 23:37:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[03-Jun-2025 23:41:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 00:04:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:04:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:12:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:17:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:20:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:24:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:27:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:33:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 00:33:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 00:33:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:33:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 00:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 00:33:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 00:33:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 00:34:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 00:34:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 01:12:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 01:24:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 01:35:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 01:50:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 01:55:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 01:55:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 01:55:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 01:57:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 01:57:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 02:01:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/TrainingProvidersProfile.php on line 8
+[04-Jun-2025 02:02:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:32:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 03:33:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 03:34:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/SubCategory.php on line 8
+[04-Jun-2025 03:39:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:39:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:40:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:40:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:40:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:40:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:42:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8
+[04-Jun-2025 03:42:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Models/MainCategory.php on line 8

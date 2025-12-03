@@ -1,0 +1,148 @@
+[03-Jun-2025 13:20:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 13:20:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 15:22:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 15:22:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 15:55:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 17:58:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 17:58:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 19:35:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 19:35:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 19:51:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:52:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:53:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:53:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:55:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:55:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:57:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 22:57:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:00:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:02:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:02:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:02:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:04:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:06:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[03-Jun-2025 23:37:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:04:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:12:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:17:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:21:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:24:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:28:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 00:58:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 01:44:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 01:44:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 02:09:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 03:41:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 03:42:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7
+[04-Jun-2025 03:42:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/TestCase.php on line 7

@@ -1,0 +1,32 @@
+[03-Jun-2025 13:21:18 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 13:21:19 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 15:23:33 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 15:23:34 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 17:58:45 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 17:58:46 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 19:37:24 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8
+[03-Jun-2025 19:37:26 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Feature/ExampleTest.php on line 8

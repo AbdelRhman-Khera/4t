@@ -1,0 +1,40 @@
+[03-Jun-2025 13:20:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 13:20:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 15:23:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 15:23:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 16:21:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 17:58:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 17:58:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 19:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 19:36:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7
+[03-Jun-2025 21:06:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/app/Providers/AppServiceProvider.php on line 7

@@ -1,0 +1,44 @@
+[03-Jun-2025 13:19:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 13:19:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 15:22:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 15:22:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 15:49:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 17:57:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 17:57:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 19:07:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 19:34:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 19:34:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7
+[03-Jun-2025 20:23:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/bootstrap/app.php on line 7

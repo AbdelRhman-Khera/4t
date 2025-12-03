@@ -1,0 +1,32 @@
+[03-Jun-2025 13:21:20 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 13:21:21 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 15:23:34 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 15:23:35 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 17:58:47 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 17:58:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 19:37:28 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7
+[03-Jun-2025 19:37:29 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/tests/Unit/ExampleTest.php on line 7

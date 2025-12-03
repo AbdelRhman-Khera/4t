@@ -1,0 +1,40 @@
+[03-Jun-2025 13:20:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 13:20:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 15:23:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 15:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 16:33:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 17:58:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 17:58:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 19:36:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 19:36:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
+[03-Jun-2025 21:25:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/technocodeacadem/public_html/api.technocode-academy.com/database/factories/UserFactory.php on line 12
